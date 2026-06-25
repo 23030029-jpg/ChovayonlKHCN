@@ -3,7 +3,7 @@ import streamlit as st
 # Tiêu đề ứng dụng
 st.set_page_config(page_title="Đánh Giá Khả Năng Cho Vay", page_icon="💰")
 
-st.title("💰 APP CHO VAY ONLINE KHÁCH HÀNG CÁ NHÂN_ĐẶNG GIA HÂN_Đề tài 9")
+st.title("💰 APP CHO VAY ONLINE KHÁCH HÀNG CÁ NHÂN_Phù Minh Đức_đề tài 4")
 
 # Nhập dữ liệu
 STV = st.number_input(
